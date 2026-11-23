@@ -4,7 +4,7 @@ A real-time strategy game in the spirit of the late-nineties classics, where gam
 
 ## Download
 
-Get **Dominion Manager** from the [Releases](https://github.com/Cormier-Solutions-LLC/dominion-of-ages-and-chaos-releases/releases) page. It installs the game, keeps it up to date on your chosen update channel (nightly, weekly, alpha, beta or official) and starts a free four-hour trial. After the trial, sign in at [access.cormierconsulting.io](https://access.cormierconsulting.io) to get your licence key.
+Get **Dominion Manager** from the [Releases](https://github.com/Cormier-Solutions-LLC/dominion-of-ages-and-chaos-releases/releases) page. It installs the game, keeps it up to date on your chosen update channel (nightly, weekly, alpha, beta or official) Sign in with your Cormier account at [access.cormierconsulting.io](https://access.cormierconsulting.io) to register your computer; new players get a free 15-day trial, and your licence stays on your account.
 
 ## Learn to play
 
