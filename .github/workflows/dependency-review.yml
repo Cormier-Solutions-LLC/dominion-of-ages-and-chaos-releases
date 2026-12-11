@@ -9,7 +9,7 @@ permissions:
 jobs:
   dependency-review:
     name: Dependency review
-    runs-on: cormier-runners
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
       # Review GitHub's dependency diff without checking out the pull request.
