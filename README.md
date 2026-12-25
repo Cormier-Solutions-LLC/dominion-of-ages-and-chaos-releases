@@ -13,3 +13,7 @@ The [player wiki](https://github.com/Cormier-Solutions-LLC/dominion-of-ages-and-
 This repository contains release downloads and the player wiki only. The game's source code is not public.
 
 © Cormier Solutions LLC. All rights reserved.
+
+## Release numbers
+
+New builds use UTC timestamps such as 2026.12.25-19-29-13. The build keeps its timestamp when promoted to another channel. The Manager and channel links stay the same.
